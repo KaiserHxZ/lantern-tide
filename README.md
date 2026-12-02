@@ -1,5 +1,9 @@
 # Lantern Tide — Keeper of the Last Light
 
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/KaiserHxZ/lantern-tide/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/KaiserHxZ/lantern-tide/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
 An original arcade game. You are the keeper of the last lantern on a night
 sea. The tide sends glowing creatures at the light from every direction.
 Aim the lantern beam to stun them, then pulse to shatter them before they
@@ -49,3 +53,7 @@ procedural Web Audio sound, no libraries, no images, no fonts to download.
   `game/src/input.js` — keyboard and mouse; `game/src/config.js` — tuning
   and wave table; `game/src/random.js` — seeded random; `game/src/shots.js`
   — reproducible screenshot scenes.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
